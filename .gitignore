@@ -1,0 +1,17 @@
+venv/
+
+__pycache__/
+
+*.pyc
+
+database/*.db
+
+reports/
+
+exports/
+
+logs/
+
+.DS_Store
+
+.vscode/
